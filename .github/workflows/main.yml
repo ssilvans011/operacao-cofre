@@ -1,0 +1,16 @@
+name: Operacao Cofre Digital
+
+on:
+  workflow_dispatch: # Permite rodar o botão manualmente
+
+jobs:
+  teste:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Inicio
+        run: echo "Executando teste de acesso ao cofre"
+
+      - name: Utilizando Secret
+        run: |
+          echo "Tentando ler a senha..."
+          echo "Senha armazenada = ${{ secrets.SENHA_EMPRESA }}"
